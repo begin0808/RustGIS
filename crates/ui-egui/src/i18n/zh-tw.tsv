@@ -6067,7 +6067,7 @@ This map has no layers yet. Add Data puts one on it.	此地圖還沒有圖層。
 This map is in a window of its own	此地圖在獨立視窗中
 This map's thumbnail, from an image.	此地圖的縮圖，來自影像。
 This map's thumbnail, from the view.	此地圖的縮圖，來自檢視。
-This platform does not report the system theme	此平臺不會回報系統主題
+This platform does not report the system theme	此平台不會回報系統主題
 This plugin can:	此外掛可以：
 This plugin runs as a program on your computer, outside RustGIS's sandbox. It can do anything you can: read and change your files, use the network and run other programs. Install it only if you trust its author.	此外掛作為程式在您的電腦上執行，位於 RustGIS 沙箱之外。它能做您能做的任何事：讀取和變更您的檔案、使用網路以及執行其他程式。請僅在信任其作者時安裝。
 This polygon was started in Edit. To apply the active class, choose Assign to selected annotation.	此多邊形是在「編輯」中開始的。要套用目前類別，請選擇「指定給所選註記」。
