@@ -98,7 +98,7 @@ A field named class already exists. Choose a text field, or rename the existing 
 a field of the associated input	關聯輸入的欄位
 a field of the associated input holding coordinates	關聯輸入中儲存坐標的欄位
 A field package opens on a computer or a phone, which have a folder for its basemaps: open it there. Bring Back (Data › Offline) takes its edits into the project here.	外業資料包在電腦或手機上開啟，它們有存放其底圖的資料夾：請在那裡開啟。「帶回」（「資料 › 離線」）會將其編輯帶入此處的專案。
-A figure draws no locator.	期刊插圖不繪製位置圖。
+A figure draws no locator.	期刊插圖不繪製定位器。
 A figure is the map edge to edge: its title, texts and style go in its caption.	插圖即整幅地圖：其標題、文字和樣式都放在圖注中。
 A file from the host page has no usable name, so it was left out	宿主頁面中的一個檔案沒有可用的名稱，因此已省略
 A flat scene centred on the view (azimuthal equidistant).	以檢視為中心的平面場景（方位等距投影）。
@@ -111,7 +111,7 @@ A key map and up to six detail maps, each numbered on it.	一幅索引圖和最�
 A label along a line isn't moved.	沿線標註不會移動。
 A label every so far along the line.	沿線每隔一段距離放置一個標註。
 A label whose class's weight isn't above this isn't placed over one of this layer's points, lines or polygons, their outlines and drawn fills (an extruded roof counts until it is raised further than its edge reaches), except its own feature's. 0: they are no obstacle.	標註類別的權重不高於此值時，標註不會放在此圖層的點、線、多邊形及其輪廓和已繪製的填色之上（拉伸的屋頂在抬升高度超過其邊緣所及範圍之前仍計算在內），但標註自身的圖徵除外。0：它們不構成障礙。
-A large serif title; the note, the locator and the legend in a column at the right.	大號襯線標題；註釋、位置圖和圖例位於右側一欄。
+A large serif title; the note, the locator and the legend in a column at the right.	大號襯線標題；註釋、定位器和圖例位於右側一欄。
 A latitude and longitude (40.7, -74.0 or 40°42'N 74°0'W), a layer, a bookmark or a value in a layer's table. Enter picks the highlighted row; Search places looks the text up as a place	緯度和經度（40.7, -74.0 或 40°42'N 74°0'W）、圖層、書籤或圖層表中的值。按 Enter 選擇醒目提示列；「搜尋地點」將文字作為地點查詢
 a layer isn't cut: copy it, then remove it with Delete	圖層無法剪下：請先複製，再用 Delete 移除
 A layer keeps at most {max} label classes besides Default.	除「預設」外，一個圖層最多可保留 {max} 個標註類。
@@ -861,7 +861,7 @@ Cancelling… {size}	正在取消… {size}
 Cap	線端
 Capture	採集
 Capture To Clipboard	擷取到剪貼簿
-Cards on a light page: the map, the locator and the legend each in one.	淺色頁面上的卡片：地圖、位置圖和圖例各佔一張。
+Cards on a light page: the map, the locator and the legend each in one.	淺色頁面上的卡片：地圖、定位器和圖例各佔一張。
 CARGO_PKG_VERSION	CARGO_PKG_VERSION
 Cartography	製圖
 Case	大小寫
@@ -1820,7 +1820,7 @@ Easting (X)	東距（X）
 Easting and northing in {crs}	{crs} 中的東坐標和北坐標
 Easting and northing in {crs} ({unit})	{crs} 中的東坐標和北坐標（{unit}）
 Eckert IV (equal-area world)	艾克特 IV（等積世界）
-Edge	滿版
+Edge	邊
 Edges	邊
 Edit	編輯
 Edit\nVertices	編輯\n頂點
@@ -3065,7 +3065,7 @@ Locate the GeoLibre runner	定位 GeoLibre 執行器
 Locate…	定位…
 Locatieserver (the Netherlands)	Locatieserver（荷蘭）
 Location	位置
-Locator	位置圖
+Locator	定位器
 Lock	鎖定
 Locked	已鎖定
 Locked: unlock it in the Format pane to move or change it	已鎖定：請在格式窗格中解鎖後再移動或變更
@@ -3687,7 +3687,7 @@ Ocean Data Platform…	Ocean Data Platform…
 octets {first} to {last}	第 {first} 至 {last} 位元組
 October	十月
 OD Cost Matrix	OD 成本矩陣
-of	欄位
+of	的
 of a geometry that doesn't say	用於未註明的幾何
 Off	關
 Off, the commands run aren't recorded; what is in the log stays	關閉，執行的命令不會被記錄；記錄中的已有內容會保留
@@ -5671,12 +5671,12 @@ The legend couldn't be loaded.	無法載入圖例。
 The level every feature's outline draws at, over that level's fills	每個圖徵的輪廓所繪製的層級，位於該層級的填滿之上
 The link doesn't say its STAC API: Find Items searches {api}	該連結未註明其 STAC API：「查詢項目」將搜尋 {api}
 The list of plugins to browse. Leave it empty for the RustGIS plugin registry.	要瀏覽的外掛清單。留空則使用 RustGIS 外掛庫。
-The locator and legend sit in this style's column: only the north arrow and scale bar take these corners.	位置圖和圖例位於這個樣式的欄中：只有指北標和比例尺使用這些角落。
+The locator and legend sit in this style's column: only the north arrow and scale bar take these corners.	定位器和圖例位於這個樣式的欄中：只有指北標和比例尺使用這些角落。
 The log cut it short or took its secrets out: it would run only in part	記錄截斷了它或移除了其中的金鑰：它只能部分執行
 The login is available for this session but was not remembered on this computer.	登入資訊可在本次工作階段中使用，但未在此電腦上記住。
 The longest a callout's line may be.	引線的最大長度。
 the map	地圖
-The map at the left; the title, locator, legend, sources and reference in a panel at the right.	地圖在左側；標題、位置圖、圖例、來源和參考資訊在右側面板中。
+The map at the left; the title, locator, legend, sources and reference in a panel at the right.	地圖在左側；標題、定位器、圖例、來源和參考資訊在右側面板中。
 The map frame shows no place there: the element is not anchored	地圖框在該處不顯示任何位置：元素未錨定
 The map from side to side of the page; a kicker and title over it, the footer under a thin rule.	地圖橫跨整個頁面；上方是眉題和標題，下方隔一條細線是頁尾。
 The map has no bookmarks.	地圖沒有書籤。
@@ -6611,7 +6611,7 @@ With the field	隨欄位
 With the fills	隨填滿一起
 With the line	隨線
 Withdrawn	已下架
-within	範圍
+within	距離
 WKT column	WKT 欄
 WMS	WMS
 WMTS	WMTS
@@ -6968,8 +6968,8 @@ Zoom: the map's zoom level, as web maps count it. Bearing: the direction the top
 {style}: outline	{style}：外框
 {text} (not used: no reference)	{text}（不使用：沒有製圖資訊）
 {text} (not used: no sources)	{text}（不使用：沒有來源）
-{text} (not used: not an edge or panel sheet)	{text}（不使用：不是滿版或面板樣式）
-{text} (not used: not an edge sheet)	{text}（不使用：不是滿版樣式）
+{text} (not used: not an edge or panel sheet)	{text}（不使用：不是邊或面板樣式）
+{text} (not used: not an edge sheet)	{text}（不使用：不是邊樣式）
 {text} (not used: not an editorial sheet)	{text}（不使用：不是專題報導樣式）
 {time} · {distance} to go	{time} · 還有 {distance}
 {tool} didn't start	{tool} 未啟動
